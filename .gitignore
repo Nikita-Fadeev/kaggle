@@ -5,7 +5,7 @@ kaggle_env/
 submission.csv
 
 # Other
-catboost_info
+catboost_info/
 
 # Python
 __pycache__/
