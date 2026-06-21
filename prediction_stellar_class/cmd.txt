@@ -1,0 +1,16 @@
+rsync -avz --delete ~/kaggle/ /mnt/c/Users/User/Desktop/kaggle/
+source kaggle_env/bin/activate
+
+kaggle competitions download -c playground-series-s6e6
+Expand-Archive -Path "playground-series-s6e6"
+mkdir src
+mkdir submissions
+mkdir notebooks
+mkdir data
+
+
+/home/user/kaggle/kaggle_env/bin/python
+
+--- Restart virtual env ---
+deactivate
+source kaggle_env/bin/activate

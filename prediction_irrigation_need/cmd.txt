@@ -1,0 +1,2 @@
+kaggle competitions download -c playground-series-s6e4 
+Expand-Archive -Path "playground-series-s6e4.zip"
