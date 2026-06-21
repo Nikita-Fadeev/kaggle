@@ -1,7 +1,11 @@
+# Main
 .env
 data/
 kaggle_env/
 submission.csv
+
+# Other
+catboost_info
 
 # Python
 __pycache__/
